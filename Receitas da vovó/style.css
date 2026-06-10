@@ -144,7 +144,7 @@ nav a:hover{
 .foto-receita{
     width:400px;
     border-radius:20px;
-    
+
 }
 
 .conteudo-receita{
@@ -172,22 +172,23 @@ nav a:hover{
 }
 
 .titulo-outras{
+    font-family: 'kaoly';
     display:flex;
     justify-content:center;
     align-items:center;
     gap:15px;
-    margin-top:70px;
-}
-
-.titulo-outras h2{
-    font-size:40px;
-    font-family: 'kaoly',serif;
     color: #5a2d0c;
     text-shadow:
     0 0 5px #fff,
     0 0 10px pink,
     0 0 20px hotpink;
     animation: glitter 1s infinite alternate;
+}
+
+.titulo-outras h2{
+   color:#4a2416;
+    font-size:45px;
+
 }
 
 .titulo-lasanha {
@@ -223,6 +224,19 @@ nav a:hover{
     }
 }
 
+.conteudo-lasanha{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 30px;
+    align-items: flex-start;
+}
+
+.foto-lasanha{
+    width: 400px;
+    border-radius: 20px;
+}
 
 .snoopy-cozinha{
     width:90px;
@@ -243,6 +257,7 @@ nav a:hover{
 }
 
 table{
+    font-family: "kgblank";
     margin: 30px auto;
     width: 70%;
     border-collapse: collapse;
